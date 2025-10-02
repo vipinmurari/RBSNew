@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import mobileImage from "@assets/stock_images/mobile_app_developme_2958ddd9.jpg";
 import aiImage from "@assets/stock_images/artificial_intellige_c8a7e723.jpg";
+import logisticsImage from "@assets/stock_images/logistics_shipping_t_16d91456.jpg";
 
 const caseStudies = [
   {
@@ -29,7 +30,7 @@ const caseStudies = [
     result: "60% reduction in operational costs",
   },
   {
-    image: aiImage,
+    image: logisticsImage,
     industry: "Logistics",
     title: "Smart Fleet Management System",
     description: "IoT-enabled platform with predictive maintenance and route optimization powered by machine learning algorithms.",
