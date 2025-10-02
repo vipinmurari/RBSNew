@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Menu, X, Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "./ThemeProvider";
+import Logo from "./Logo";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -19,8 +20,8 @@ export default function Header() {
       <nav className="mx-auto max-w-7xl px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-12">
-            <a href="#" className="text-2xl font-bold tracking-tight" data-testid="link-home">
-              RBS Systems
+            <a href="#" data-testid="link-home">
+              <Logo />
             </a>
             <div className="hidden md:flex gap-8">
               {navigation.map((item) => (

@@ -3,6 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import Logo from "./Logo";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -41,9 +42,9 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-16">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div>
-            <h3 className="text-2xl font-bold mb-4" data-testid="text-footer-brand">
-              RBS Systems
-            </h3>
+            <div className="mb-4" data-testid="text-footer-brand">
+              <Logo />
+            </div>
             <p className="text-muted-foreground mb-6" data-testid="text-footer-description">
               Delivering innovative software solutions that drive business transformation across the US and Europe.
             </p>
